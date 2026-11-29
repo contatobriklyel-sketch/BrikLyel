@@ -1,11 +1,11 @@
-BrikLyel — site institucional
+# BrikLyel — site institucional
 
 Site de apresentação da BrikLyel, empresa de tecnologia e soluções digitais.
 
 ## Conteúdo
 
 - `index.html`: site completo, responsivo e em português.
-- `assets/briklyel-logo.jpg`: logo fornecida para o projeto.
+- `briklyel-logo.jpg`: logo fornecida para o projeto.
 - `LICENSE`: aviso de direitos autorais e uso reservado.
 
 ## Visualização local
@@ -21,4 +21,3 @@ Antes de divulgar, substitua o link genérico do WhatsApp no `index.html` pelo l
 ## Contato
 
 Adicione aqui os canais oficiais da BrikLyel quando estiverem definidos.
-# BrikLyel
